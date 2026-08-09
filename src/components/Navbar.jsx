@@ -9,7 +9,7 @@ function Navbar() {
 
   const handleNavigation = (path) => {
     navigate(path);
-    setIsOpen(false); // Close mobile menu on navigate
+    setIsOpen(false); 
   };
 
   return (
@@ -30,7 +30,6 @@ function Navbar() {
           </h1>
         </div>
 
-        {/* Desktop Navigation Links */}
         <div className="nav-links hidden md:flex items-center gap-8">
           <a
             className="font-semibold hover:text-sky-500 transition cursor-pointer"
@@ -76,7 +75,7 @@ function Navbar() {
               viewBox="0 0 24 24"
             >
               {isOpen ? (
-                // Close (X) Icon
+                // Close (X) Icon 
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -118,6 +117,12 @@ function Navbar() {
             onClick={() => handleNavigation("/bookmarks")}
           >
             Bookmarks
+          </a>
+          <a
+            className="block font-semibold hover:text-sky-500 transition cursor-pointer"
+            onClick={() => handleNavigation("/about")}
+          >
+            About
           </a>
         </div>
       )}
