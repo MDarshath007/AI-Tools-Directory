@@ -1365,5 +1365,24 @@ const tools = [
     image: "/images/sourcegraph-cody.png",
     featured: false,
   },
+  {
+    id: 101,
+    name: "Agent QA",
+    slug: "agent-qa",
+    category: "Coding",
+    pricing: "Source-available",
+    description:
+      "Autonomous QA agent for natural-language web and mobile application testing.",
+    features: [
+      "Web Application Testing",
+      "Android and iOS Testing",
+      "CLI, MCP, and Agent Skills",
+      "Execution Memory and UI Adaptation",
+    ],
+    website: "https://vostride.com/docs/agent-qa",
+    image:
+      "https://www.google.com/s2/favicons?sz=128&domain_url=https%3A%2F%2Fvostride.com%2Fdocs%2Fagent-qa",
+    featured: false,
+  },
 ];
 export default tools;
