@@ -61,6 +61,50 @@ cd ai-tools-directory
 npm install
 npm run dev
 ```
+## Docker Deployment
+
+This project is containerized using Docker with a multi-stage build approach.
+
+### Technologies Used
+- Docker
+- Node.js 22 Alpine
+- Nginx Alpine
+- React + Vite
+
+### Docker Architecture
+
+The application uses a multi-stage Docker build:
+
+1. **Build Stage:** Uses Node.js to install dependencies and generate optimized production files using `npm run build`.
+2. **Production Stage:** Uses Nginx to serve the generated static files.
+
+### Build Docker Image
+
+```bash
+docker build -t your-dockerhub-username/react-frontend .
+```
+
+### Run Container
+
+```bash
+docker run -d -p 8080:80 --name react-frontend your-dockerhub-username/react-frontend
+```
+
+Access the application:
+
+`http://localhost:8080`
+
+### Pull from Docker Hub
+
+```bash
+docker pull your-dockerhub-username/react-frontend
+```
+
+### Run from Docker Hub
+
+```bash
+docker run -d -p 8080:80 --name react-frontend your-dockerhub-username/react-frontend
+```
 
 ## 👨‍💻 Author
 
