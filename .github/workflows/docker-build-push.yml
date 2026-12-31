@@ -1,0 +1,14 @@
+name: Docker CI/CD Pipeline
+
+on:
+    push:
+        branches:
+            - main
+    
+jobs:
+    build-and-push:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Step 1
+              run: echo "Hello GitHub Actions"

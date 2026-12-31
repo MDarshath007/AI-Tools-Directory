@@ -1,16 +1,8 @@
+
 import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
 
 export default function DarkModeToggle() {
   const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  // Ensures component is mounted on the client to avoid hydration mismatch
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  if (!mounted) return null;
 
   return (
     <button
