@@ -23,11 +23,11 @@ jobs:
             - name: Run Build
               run: npm run build
             - name: Docker Image Build
-              run: docker build -t arshath082/ai-tools-directory .
+              run: docker build -t arshath082/ai-tools-directory:0.0.1 .
             - name: Docker Login
               uses: docker/login-action@v4
               with:
                 username: ${{vars.DOCKER_USER_NAME}}
                 password: ${{secrets.DOCKER_PASSWORD}}
             - name: Docker image push
-              run: docker push arshath082/ai-tools-directory
+              run: docker push arshath082/ai-tools-directory:0.0.1
